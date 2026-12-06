@@ -5,6 +5,14 @@ import logo from '../logo.png';
 
 const experiences = [
   {
+    date: "JUN 2026 - Present",
+    title: "Software Engineer I",
+    company: "McMaster Carr",
+    description: `I am currently a part of the mcmaster.ai team, where we are developing an AI assistant that helps industrial customers find exactly what they need from our catalog of over 1 million products.`,
+    tech: ["C#", "React", "Python"],
+    link: "https://www.mcmaster.com/"
+  },
+  {
     date: "JUN 2025 - AUG 2025",
     title: "Software Engineering Intern",
     company: "JP MORGAN CHASE & CO",
@@ -29,7 +37,7 @@ const experiences = [
     link: "https://www.hackrice.com/"
   },
   {
-    date: "DEC 2023 - Present",
+    date: "DEC 2023 - MAY 2026",
     title: "Webmagister",
     company: "JONES RESIDENTIAL COLLEGE",
     description: "Ensuring up-to-date content, managing/maintaining the website, and implementing improvements to enhance user experience.",
@@ -45,7 +53,7 @@ const experiences = [
     link: "https://www.hackrice.com/"
   },
   {
-    date: "AUG 2023 - Present",
+    date: "AUG 2023 - MAY 2027",
     title: "Student Computing Consultant",
     company: "OFFICE OF INFORMATION AND TECHNOLOGY",
     description: "As an SCC, I provide in-person support and trouble-shooting assistance to students, faculty, and staff at Rice with a variety of technology-related issues. I also continuously monitor our help request dashboard and respond asynchronously to questions.",

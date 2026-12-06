@@ -80,11 +80,12 @@ const About = () => (
       </div>
       <div className="about-text">
         <h1>Hello, my name is Ananya!</h1>
-        <p>I’m a senior at Rice University majoring in Computer Science with a minor in Data Science.</p>
+        <p>I’m a software engineer at McMaster Carr, based in Chicago, where I work on the software and technology that powers our industrial supply operations.</p>
+        <p>I graduated from Rice University in May 2026 where I majored in Computer Science with a minor in Data Science.</p>
         <p>I’m passionate about using technology to solve real-world problems and my interests lie in cloud computing, data analytics, user-focused design, and machine learning.</p>
         <p>I thrive in collaborative environments and enjoy using using my creative and critical thinking mindset to approach the work I do. I’m excited to pursue a career in this dynamic field with limitless opportunities to learn new things every day.</p>
         <div className="about-buttons">
-          <a className="button-link" href="mailto:ar156@rice.edu" target="_blank" rel="noopener noreferrer">
+          <a className="button-link" href="mailto:ananya.rao@gmail.com" target="_blank" rel="noopener noreferrer">
             <MdEmail size={20} /> Email Me
           </a>
           <a className="button-link" href="/resume.pdf" download>
